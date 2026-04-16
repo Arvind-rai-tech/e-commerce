@@ -1,0 +1,83 @@
+body {
+  background: linear-gradient(to right, #eef2f3, #dfe9f3);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(45deg, #1e3c75, #2a5294);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Controls */
+input, select {
+  border-radius: 10px !important;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Cards */
+.card {
+  border: 2px solid black;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  background: #fff;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card img {
+  height: 180px;
+  object-fit: contain;
+  padding: 10px;
+}
+
+/* Buttons */
+.btn-primary {
+  background: linear-gradient(45deg, #36d1dc, #5b86e5);
+  border: none;
+  border-radius: 8px;
+}
+
+.btn-success {
+  background: linear-gradient(45deg, #11998e, #38ef7d);
+  border: none;
+  border-radius: 8px;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* Loader */
+#loader {
+  font-size: 22px;
+  font-weight: bold;
+  color: #2a5298;
+}
+
+/* Modal */
+.modal-content {
+  border-radius: 20px;
+}
+
+/* Footer */
+.footer {
+  background: linear-gradient(45deg, #1e3c72, #2a5298);
+  box-shadow: 0 -4px 12px rgba(0,0,0,0.2);
+}
+
+.footer-link {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-link:hover {
+  color: #ffd700;
+}
